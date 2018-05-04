@@ -2,7 +2,7 @@ There are several ways to contribute to the development of Budgista.
 
 # Translations
 
-You can halp translating Budgista to your language by joining [our project on POEditor](https://poeditor.com/join/project/mAduDht2R8).
+You can help translating Budgista to your language by joining [our project on POEditor](https://poeditor.com/join/project/mAduDht2R8).
 
 # Guides
 
