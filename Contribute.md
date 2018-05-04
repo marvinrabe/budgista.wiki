@@ -1,4 +1,4 @@
-There are several ways to contribute to the development of Budgista
+There are several ways to contribute to the development of Budgista.
 
 # Translations
 
@@ -18,4 +18,4 @@ Create pull requests on Github with your changes. Everything is welcome!
 
 # Security Issues
 
-If you found serious security issues. Please [contact us](mailto:support@budgista.com) directy before providing any pull request or creating public issues. 
+If you found serious security issues. Please [contact us](mailto:support@budgista.com) directly before providing any pull request or creating public issues. 
